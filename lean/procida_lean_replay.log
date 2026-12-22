@@ -1,0 +1,231 @@
+============================================================
+BoundEntangledSteering Clean-Room Replay, Axiom & Kernel Check
+============================================================
+Date UTC:    2026-12-22T01:20:29Z
+Lean:        Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+Lake:        Lake version 5.0.0-src+68218e8 (Lean version 4.31.0)
+Toolchain:   leanprover/lean4:v4.31.0
+Mathlib rev: fabf563a7c95a166b8d7b6efca11c8b4dc9d911f
+
+=== [0/7] Git working-tree check ===
+PASS: Standalone clean-room source directory (no .git repository).
+
+=== [1/7] Forbidden token scan ===
+PASS: Zero forbidden tokens across all library and audit Lean files.
+
+=== [2/7] Line counts ===
+   678 LHSBounds.lean
+   997 Extendibility.lean
+   586 LinearShrinking.lean
+   805 UPBFamily.lean
+  1686 ConcreteSteeringAndFaces.lean
+   753 ConcreteExtendibility.lean
+   173 NoisyIcoBridge.lean
+    17 BoundEntangledSteering.lean
+   166 Audit.lean
+    60 Closure.lean
+  5921 total
+
+=== [3/7] Clean elaboration of all modules (zero errors, zero warnings) ===
+--- Building LHSBounds.lean ---
+--- Building Extendibility.lean ---
+--- Building LinearShrinking.lean ---
+--- Building UPBFamily.lean ---
+--- Building ConcreteSteeringAndFaces.lean ---
+--- Building ConcreteExtendibility.lean ---
+--- Building NoisyIcoBridge.lean ---
+--- Building BoundEntangledSteering.lean ---
+PASS: All 8 modules elaborated with 0 errors and 0 warnings.
+
+=== [4/7] Running Audit.lean (#print axioms on 100% of public theorems & lemmas) ===
+'LHSBounds.vecNormSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.vecNormSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.vecNormSq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.star_dot_self_eq_vecNormSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.star_mul_self_eq_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.star_dot_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.qform_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.herm_dot_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.psd_qform_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.psd_dot_im_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.psd_quad_zero_imp_mulVec_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.three_indep_annihilate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.pointwise_lhs_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.lhs_unweighted_operator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.lhs_weighted_from_unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.stochastic_convex_hull_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.linear_6ray_lhs_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.schur_subset_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.qform_projVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.psd_lift_from_vec_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.maxMix9_witness_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.white_noise_steering_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LHSBounds.separable_lhs_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.strictPD_imp_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.strictPD2Ext_imp_2Ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.swapBB'_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.swapBB'_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.swapBB'_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.trB'_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.trB'_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.trB'_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.trB'_maxMix27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.swapBB'_maxMix27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.swapAB_whiteNoise9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.strict_2ext_convex_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.bilateral_strict_2ext_convex_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.strict_interior_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.support_intersection_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.trace_mul_psd_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.separating_witness_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.not_2ext_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.two_ext_B_implies_two_setting_BA_lhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.ger_psd_of_row_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.realMat_psd_of_gram_add_ger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.liftSym27_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.liftSym27_swapBB'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.liftSym27_trB'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.liftSym27_row_l1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Extendibility.strictPD2Ext_of_symGram_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.real_traceless_sym2x2_no_common_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.complex_traceless_sym2x2_unique_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.rank1_real_shrinking_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.rank3_real_povm_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.rank3_spectral_refinement_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.real_ppt_antisymmetric_Fb_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.pythagorean_face_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.four_complex_face_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.Lmap_eq_Lmap_re_of_ptA_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.Lchi_faceProj_eq_realRank2Face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.real_rank2_face_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.real_rank2_face_effect_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearShrinking.sosMat3_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.rhoTilesEntry_eq_72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.tiles_B_marginal_z' depends on axioms: [propext]
+'UPBFamily.tiles_A_marginal_z' depends on axioms: [propext]
+'UPBFamily.tiles_B_marginal_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.tiles_A_marginal_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.tiles_colBZ_swap' depends on axioms: [propext]
+'UPBFamily.tiles_colAZ_swap' depends on axioms: [propext]
+'UPBFamily.tiles_colB_swap' depends on axioms: [propext, Quot.sound]
+'UPBFamily.tiles_colA_swap' depends on axioms: [propext, Quot.sound]
+'UPBFamily.deltaR_eq_ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.rhoUPB_eq_num_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.rhoTilesC_state_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.rhoUPB_C_state_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.sosMat27_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.sosMat27_swapBB'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.sosMat27_trB'_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.wtB_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.wtA_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.colB_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.colA_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.upb_B_marginal_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.upb_A_marginal_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.upb_family_bilateral_2ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.upb_family_minors_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.upb_family_detG_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.pyramid_upb_bilateral_2ext_and_detG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.upb14_11_bilateral_2ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UPBFamily.tiles_bilateral_2ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.G120_inv_R120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoIcoQ_eq_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoIcoQ_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoIcoQ_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoIcoQ_ptB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoIcoQ_ptA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoUPB14Q_ptA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoTilesQ_ptA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.tiles_rank1_real_obstruction_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.upb14_11_rank1_real_obstruction_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConcreteSteeringAndFaces.sico_rank1_real_obstruction_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.tiles_face_sos_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.upb14_face_sos_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.ico_face_sos_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.sico_kernel_rays_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.sico_general_position_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.sico_witness_enclosures_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.sico_schur_all_masks_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.sico_schur_all_masks_BA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.rhoIcoC_state_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.concrete_face_loophole_all_three_states' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConcreteSteeringAndFaces.sico_schur_all_subsets_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteSteeringAndFaces.sico_schur_all_subsets_BA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.sico_det7_mod1009_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.sico_det7_mod1009_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.WB_symm_z' does not depend on any axioms
+'ConcreteExtendibility.WA_symm_z' does not depend on any axioms
+'ConcreteExtendibility.RWB_upper_z' does not depend on any axioms
+'ConcreteExtendibility.RWA_upper_z' does not depend on any axioms
+'ConcreteExtendibility.WB_ger_rows_ok' does not depend on any axioms
+'ConcreteExtendibility.WA_ger_rows_ok' does not depend on any axioms
+'ConcreteExtendibility.WB_traces_neg_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.WA_traces_neg_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.RXB_upper_z' does not depend on any axioms
+'ConcreteExtendibility.RXA_upper_z' does not depend on any axioms
+'ConcreteExtendibility.RXB_res_rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.RXA_res_rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.sico_and_7e10_not_2ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteExtendibility.sico_eps0_bilateral_strictPD_2ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyIcoBridge.lamMinIco_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyIcoBridge.lamMinIco_decimal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyIcoBridge.mod1009_witnesses_nonzero' depends on axioms: [propext]
+'NoisyIcoBridge.boundary_8823_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyIcoBridge.window_interval_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyIcoBridge.noisy_ico_window_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoisyIcoBridge.sico_noisy_window_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified 136 declarations in Audit.lean (Expected: 136, Missing: 0, Extra: 0).
+PASS: 100% coverage (Missing: 0, Extra: 0) and ONLY standard Lean axioms (propext, Classical.choice, Quot.sound).
+
+=== [5/7] Kernel Constant-Closure Audit (Closure.lean) ===
+Module LHSBounds has 45 constants
+Module Extendibility has 69 constants
+Module LinearShrinking has 57 constants
+Module UPBFamily has 168 constants
+Module ConcreteSteeringAndFaces has 611 constants
+Module ConcreteExtendibility has 244 constants
+Module NoisyIcoBridge has 10 constants
+Checked 1204 roots and a closure of 43616 constants
+Transitive axioms [propext, Classical.choice, Quot.sound]
+
+=== [6/7] Independent kernel replay via lake env leanchecker --verbose ===
+--- lake env leanchecker --verbose LHSBounds ---
+replaying LHSBounds
+--- lake env leanchecker --verbose Extendibility ---
+replaying Extendibility
+--- lake env leanchecker --verbose LinearShrinking ---
+replaying LinearShrinking
+--- lake env leanchecker --verbose UPBFamily ---
+replaying UPBFamily
+--- lake env leanchecker --verbose ConcreteSteeringAndFaces ---
+replaying ConcreteSteeringAndFaces
+--- lake env leanchecker --verbose ConcreteExtendibility ---
+replaying ConcreteExtendibility
+--- lake env leanchecker --verbose NoisyIcoBridge ---
+replaying NoisyIcoBridge
+--- lake env leanchecker --verbose BoundEntangledSteering ---
+replaying BoundEntangledSteering
+
+=== [7/7] SHA-256 Manifest of all Lean inputs ===
+efac0b94923b2d8b6840cd35be9177ad0fc5ab2332f4f4311c98712cee92fdee  lean-toolchain
+2eebb88e81d456e4ed7daab4bdf2a6076086ef2d4f7cc6c2aff710c450c51880  lakefile.toml
+0300e148d4915f6d9f9783f7a54fb5940694fcff0c29fcc8ab80be6bceba58ed  lake-manifest.json
+f2d4dddc5648373afd371d7ee305bc17b518643f704e8e90644b3253464d09ad  NOTICE.md
+0edea7257b58728fb45b84421e2697684e032d1f01be04872a9ddcbe800af967  LHSBounds.lean
+5086f9a260c42c327118dafc58cb2317b911bc302e1b544c3c12656eaf589928  Extendibility.lean
+86f9bf6f857abc330620e98c2396030538f5b08723926ac2aa7f18fda42a1e22  LinearShrinking.lean
+96ba6899bdfad2952399521d40a9f80ccaf6f2cdb8ae34aba3f691a67477ba4a  UPBFamily.lean
+8c03e75a85875f570c0839de41a1d81f8c110ade627a23878c1be7a6420ea6ee  ConcreteSteeringAndFaces.lean
+b722788ef2197aa8d33f14a9a9ba6640ce55e209e68a90fb625563e092e5694c  ConcreteExtendibility.lean
+877a8521ff5991e68b594fd3754a793e53cafbfa82f07e3a1c0b306771738b5f  NoisyIcoBridge.lean
+d831d9c90ae62d0b2373e38edd8c09a1d51cc0fb3d80b10fe9af8b164b27f87b  BoundEntangledSteering.lean
+5c1d2a6b03c7566bc281a73a3a9432f58cc6d04878a77ab95898caee201fbe9b  Audit.lean
+4e2ba1704a09d23078aaa0693ea7059fd27569ae39e515fa7906ff3f80421853  Closure.lean
+dd04662e096a7493425af2de3a4b95f031c8deb4163326b41ffbf724aaa64db3  run_on_procida.sh
+============================================================
+ALL CHECKS PASSED (EXIT 0)
+============================================================

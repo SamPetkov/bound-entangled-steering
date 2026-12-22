@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the revision used for verification."
+title: "Exact 1-Copy Steering, Bilateral 2-Extendibility, and Linear-Shrinking Geometry of Bound-Entangled Two-Qutrit States"
+type: software
+authors:
+  - family-names: Petkov
+    given-names: Samuil
+    affiliation: "Department of Physics, École normale supérieure, Université PSL, Paris, France"
+date-released: "2026-12-21"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Exact 1-Copy Steering, Bilateral 2-Extendibility, and Linear-Shrinking Geometry of Bound-Entangled Two-Qutrit States"
+  authors:
+    - family-names: Petkov
+      given-names: Samuil
+      affiliation: "Department of Physics, École normale supérieure, Université PSL, Paris, France"
+  year: 2026
